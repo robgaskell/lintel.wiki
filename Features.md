@@ -134,6 +134,12 @@ Read and Split show the rendered page.
 - **Mermaid diagrams.** A fenced code block marked `mermaid` shows as a diagram. If the
   diagram has an error, Lintel shows the error instead. Diagrams follow the light or dark
   theme.
+- **Maths.** Write a formula between dollar signs, such as `$E = mc^2$`. Two dollar signs
+  on lines of their own, or a fenced code block marked `math`, make a formula on its own
+  line. The rules follow GitHub's: `costs $5 and $10` stays text, and `\$` is a dollar
+  sign. A formula with an error shows its source and the error instead. Some formulas are
+  too long or too deep to draw safely; see the
+  [known issues](https://github.com/robgaskell/lintel/blob/main/docs/known-issues.md).
 - **Code highlighting.** Fenced code blocks are coloured for Bash, CSS, diff, Go, INI and
   TOML, JavaScript, JSON, Markdown, Python, Rust, shell, SQL, TypeScript, HTML and XML, and
   YAML. Other languages show as plain code.
@@ -173,7 +179,8 @@ Choose **Edit > Find…**, or press Cmd+F.
   Shift+Enter for the previous one. Press Escape to close it.
 
 Find in Read ignores letter case. It matches across bold and italic text. It skips the
-hidden part of a closed `<details>` section and searches only its summary.
+hidden part of a closed `<details>` section and searches only its summary. It does not
+find text inside a formula, and a match never runs across one.
 
 ## Images
 

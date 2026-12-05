@@ -17,6 +17,8 @@ toolbar, tabs, outline and status bar do not print.
   It uses your reading font, text size and light colours from **Settings > Appearance**.
 - **Diagrams.** Mermaid diagrams print drawn, in the light theme. Lintel waits for them to
   finish drawing before the print dialog opens.
+- **Maths** prints as drawn in the page. A formula on its own line is not split across
+  two pages.
 - **Images.** Images from your computer print. Lintel waits for them to load first.
   Images from the web print only if Lintel may load them: see **Remote images** in
   **Settings > Appearance**. Otherwise a box with the image's alt text prints in their
@@ -67,6 +69,8 @@ it to someone.
   without that font shows another one.
 - **Code blocks** keep their syntax colours.
 - **Diagrams** are drawn into the page as SVG, in the light theme.
+- **Maths** is drawn, with its fonts inside the file. This makes a file with maths about
+  370 KB larger.
 - **Images from your computer** are copied into the file, so they still show when you move
   or send it.
 - **Images from the web** are not downloaded. Each becomes a link that shows the image's
@@ -94,6 +98,8 @@ The file loads nothing from the internet and has no scripts.
 - **Diagrams** become PNG pictures, drawn in the light theme at twice their size so they
   stay sharp. A wide diagram is shrunk to fit the page. If a diagram cannot be drawn, its
   Mermaid code appears instead.
+- **Maths** becomes Word equations you can edit. A formula Word cannot read appears as
+  its source text.
 - **Images from your computer** are copied into the file. SVG and WebP images become PNG.
 - **Images from the web** are not downloaded. Each shows as its alt text.
 - **Front matter** is left out.
@@ -108,8 +114,9 @@ lose their labels. See the
 
 ### Maths
 
-Lintel does not typeset maths. Maths such as `$x^2$` appears as the text you typed, on
-paper and in both exports.
+Print, PDF, HTML and Word all show maths. In a few rare layouts Word reads a formula
+differently from the page; see the
+[known issues](https://github.com/robgaskell/lintel/blob/main/docs/known-issues.md#word-export).
 
 ### Untitled documents
 
