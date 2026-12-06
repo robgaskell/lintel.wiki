@@ -29,6 +29,9 @@ To stop the update check, open Settings, go to **Updates**, and turn off
 Web images are blocked until you click **Load images** or **Always load**. To block them for
 good, open Settings, go to **Appearance**, and set **Remote images** to **Always block**.
 
+Spelling is checked on your computer, with dictionaries built into Lintel. Your text is not
+sent anywhere.
+
 ## Where are my settings stored?
 
 In a file called `settings.json`, in this folder:
@@ -64,6 +67,23 @@ Open Settings and go to **Lint**.
 
 A document in a folder with a `.markdownlint` file uses that file's rules instead. See
 [Lint rules](Lint-Rules).
+
+## Which languages can Lintel check spelling in?
+
+English (UK) and English (US). Choose the default in Settings > **Spelling**, or a
+language for one document from the status bar. See [Spelling](Features#spelling).
+
+To turn spelling off, open Settings, go to **Spelling**, and turn off **Check spelling**.
+
+## Where are the words I added to the dictionary?
+
+In a file called `dictionary.txt`, one word per line, in this folder:
+
+- **macOS**: `~/Library/Application Support/com.robgaskell.lintel`
+- **Windows**: `%APPDATA%\com.robgaskell.lintel`
+- **Linux**: `~/.config/com.robgaskell.lintel`
+
+To remove a word, open Settings, go to **Spelling**, and click **Remove** next to it.
 
 ## Which Markdown flavour does Lintel use?
 

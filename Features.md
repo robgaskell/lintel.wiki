@@ -127,6 +127,57 @@ shows a count, such as "3 lint warnings", in the status bar.
 You can turn rules on and off in Settings, or with a `.markdownlint` file. For the rules,
 the settings and the config files Lintel reads, see [Lint rules](Lint-Rules).
 
+## Spelling
+
+![The spelling card for a misspelt word, with suggestions, Add to Dictionary and Ignore](images/spelling-card.png)
+
+Lintel checks your spelling in English (UK) or English (US) as you type, in Edit and Split.
+A misspelt word gets a wavy underline in its own colour, so you can tell it from a lint
+underline.
+
+To fix a word:
+
+- **Right-click it.** The menu shows up to five suggestions, then **Add to Dictionary** and
+  **Ignore**.
+- **Or put the cursor in it and press Option+Enter** on macOS, or Alt+Enter on Windows and
+  Linux. A card opens with the same choices. If the word also has a lint issue, the card
+  shows both.
+- **Edit > Spelling > Next Misspelling** goes to the next misspelt word and opens its card.
+  Press Cmd+; on macOS, or F7 on Windows and Linux.
+
+**Add to Dictionary** saves the word for good, in every document and every window.
+**Ignore** stops marking the word in this document until you close it.
+
+Lintel does not check code, maths, web addresses, link targets, HTML or front matter.
+
+### The document's language
+
+![The language list in the status bar, with English (UK), English (US) and Use the app default](images/spelling-language.png)
+
+The status bar shows the language Lintel checks the document in, such as **English (UK)**.
+Click it to choose another language for this document. Lintel writes your choice into the
+document's front matter as `lang: en-US`, and adds a front matter block if the document has
+none. One Undo takes the change back. **Use the app default** removes the `lang:` line.
+
+If a document already has a `lang:` value Lintel does not know, such as `lang: fr`, the
+status bar says so and Lintel checks the document in your default language. Your `lang:`
+line is left as it is.
+
+The front matter card in Read view, print and export leaves out `lang`.
+
+### Spelling settings
+
+![Settings, Spelling section](images/settings-spelling.png)
+
+Open Settings and go to **Spelling** to:
+
+- turn **Check spelling** off or on;
+- choose the default **Language**: **Automatic** follows your system's language, or choose
+  English (UK) or English (US);
+- see **Your words**, the words you have added, and remove any of them.
+
+Spelling is checked on your computer. Your text is not sent anywhere.
+
 ## Rendering
 
 Read and Split show the rendered page.
@@ -145,7 +196,8 @@ Read and Split show the rendered page.
   YAML. Other languages show as plain code.
 - **Front matter.** A YAML block between `---` lines at the top of the file shows as a
   **Front matter** card above the page. A list of plain values shows as small labels. If
-  the YAML has an error, the card shows the error and its line.
+  the YAML has an error, the card shows the error and its line. The card leaves out `lang`,
+  the document's spelling language.
 - **Tables, strikethrough and web addresses.** A bare web address becomes a link.
 - **Task lists.** `- [ ]` and `- [x]` show as boxes.
 - **Collapsible sections.** HTML `<details>` and `<summary>` show as a section you can open
@@ -256,7 +308,7 @@ which folder to add. For more, see the
 On macOS, choose **Lintel > Settings…**. On Windows and Linux, choose **File > Settings…**.
 Or press Cmd+, on macOS and Ctrl+, on Windows and Linux.
 
-Settings has five sections.
+Settings has six sections.
 
 - **Appearance**: theme, accent colour, custom palettes, fonts, text size and
   **Remote images**. See [Themes and colours](#themes-and-colours).
@@ -268,6 +320,8 @@ Settings has five sections.
     this opens the Default apps page of Windows Settings, where you choose Lintel.
 - **Lint**: **Lint documents with markdownlint** turns lint on and off. Below it, each
   rule has its own switch. See [Lint rules](Lint-Rules).
+- **Spelling**: **Check spelling**, the default **Language**, and **Your words**. See
+  [Spelling](#spelling-settings).
 - **Updates**: the version, **Check for updates automatically**, **Check now**, and
   **Restart now** when an update is ready. See [Updating](Updating).
 

@@ -1,5 +1,5 @@
 Lintel is a free desktop app for reading and editing Markdown files on macOS, Windows and
-Linux. It checks your Markdown as you type and can fix what it finds.
+Linux. It checks your Markdown and your spelling as you type, and can fix what it finds.
 
 To download and install Lintel, see the
 [README](https://github.com/robgaskell/lintel#install).

@@ -46,9 +46,11 @@ shortcut. See [Export and print](Export-and-Print).
 | **Select All** | Cmd+A | Ctrl+A |
 | **Find…** | Cmd+F | Ctrl+F |
 | **Find and Replace…** | Option+Cmd+F | Ctrl+Alt+F |
+| **Spelling > Next Misspelling** | Cmd+; | F7 |
 
 Undo and Redo work in Read view too, for example after you tick a task box. In Read view,
-**Find…** opens the preview's find bar, and **Find and Replace…** does nothing.
+**Find…** opens the preview's find bar, and **Find and Replace…** and **Next Misspelling**
+do nothing.
 
 ## View menu
 
@@ -116,6 +118,24 @@ Press Cmd+F or Ctrl+F to open the find panel.
 
 The lint card opens with focus on its first **Fix** button. To open the lint list, click
 the lint count in the status bar. See [Lint rules](Lint-Rules).
+
+## Spelling keys
+
+| Action | macOS | Windows and Linux |
+| --- | --- | --- |
+| Go to the next misspelt word and open its card | Cmd+; | F7 |
+| Open the spelling card for the word at the cursor | Option+Enter | Alt+Enter |
+| Open the right-click menu for the word at the cursor | – | Menu key or Shift+F10 |
+| In the spelling card: use the focused suggestion or button | Enter | Enter |
+| In the spelling card: move between its buttons | Tab, Shift+Tab | Tab, Shift+Tab |
+| In the spelling card: close it and go back to the text | Escape | Escape |
+| Language in the status bar: open its list | Enter or Space | Enter or Space |
+| In the language list: move between languages | Up, Down | Up, Down |
+| In the language list: close it | Escape | Escape |
+
+Option+Enter or Alt+Enter opens the spelling card when the cursor is in a misspelt word,
+and the lint card otherwise. The spelling card opens with focus on its first suggestion.
+See [Spelling](Features#spelling).
 
 ## Read view
 
