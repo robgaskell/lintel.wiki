@@ -8,7 +8,7 @@ Where this page says Cmd, use Ctrl on Windows and Linux.
 
 ## Edit, Read and Split
 
-![A document in Split: Markdown on the left, the rendered page on the right](images/split-light.png)
+![A document in Split: Markdown on the left, the rendered page with a pie chart on the right, and the sidebar in Outline](images/split-light.png)
 
 Each tab shows its document in one of three modes:
 
@@ -27,7 +27,7 @@ Read it shows the word count and the reading time, such as "4 min read".
 
 ## Two views of one document
 
-![One document shown in two groups, each scrolled to a different section](images/split-two-views-read.png)
+![One document shown in two groups in Read, each scrolled to a different section](images/split-two-views-read.png)
 
 **Split Right** and **Split Down** open a second view of the same document, even when only
 one tab is open. You find them in the **View** menu, in the tab's right-click menu and on
@@ -236,7 +236,7 @@ Links are underlined.
 
 ### Ticking tasks in Read view
 
-![Read view with a ticked task, and the find bar showing the current match and how many matches there are](images/read-find-tasks.png)
+![Read view with ticked tasks, and the find bar showing the current match and how many matches there are](images/read-find-tasks.png)
 
 In Read, or in Split's page, click a task box to tick or untick it. You can also focus the
 box and press Space. The document changes to `- [x]` or `- [ ]`.
@@ -275,7 +275,7 @@ such as "Save the document to show relative images."
 
 ### Web images
 
-![The bar that says web images were blocked, with Load images and Always load](images/remote-images.png)
+![The bar that says web images were blocked, with Load images and Always load, and the blocked image shown as its alt text](images/remote-images.png)
 
 Images from the web are blocked at first, to protect your privacy. A bar says "This
 document has remote images. They were blocked to protect your privacy." Then:
@@ -304,7 +304,7 @@ Lintel watches the files you have open. If another app changes one:
 
 ## Themes and colours
 
-![Lintel in the dark theme](images/split-dark.png)
+![A document in Split in the dark theme, with a pie chart on the rendered page](images/split-dark.png)
 
 Open Settings and go to **Appearance**.
 
@@ -337,7 +337,7 @@ To choose the language:
 Lintel changes language at once, in every window, with no restart. **Match system**
 follows your computer's language. If Lintel does not have that language, it uses English.
 
-![Settings, Appearance section, with the Language list](images/settings-language.png)
+![Settings, Appearance section, with the Language list open: Match system, English and Deutsch](images/settings-language.png)
 
 Some text stays in English whichever language you choose. This includes markdownlint's
 detail in square brackets on a lint warning, error messages from the maths and diagram
@@ -360,7 +360,7 @@ which folder to add. For more, see the
 
 ## Settings
 
-![Settings, Appearance section](images/settings-appearance-light.png)
+![Settings, Appearance section, in the light theme](images/settings-appearance-light.png)
 
 On macOS, choose **Lintel > Settings…**. On Windows and Linux, choose **File > Settings…**.
 Or press Cmd+, on macOS and Ctrl+, on Windows and Linux.

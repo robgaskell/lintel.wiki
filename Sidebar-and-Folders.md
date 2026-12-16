@@ -124,8 +124,8 @@ scrolls it into view. A file with unsaved changes shows ● after its name.
 
 ### Use the tree with the keyboard
 
-Press F6 until focus is in the sidebar, or choose **View > Files**. Each row that has focus
-shows a ring in the accent colour.
+Press F6 until focus is in the sidebar, or choose **View > Files**. Each row you move to with
+the keyboard shows a ring in the accent colour.
 
 | Action | macOS | Windows and Linux |
 | --- | --- | --- |
@@ -191,7 +191,7 @@ tabs of files inside a folder you rename.
 Lintel refuses to rename an item to the name of a file that is still open in a tab. Close
 that tab first, or choose another name.
 
-![The rename field on a row in the Files tree](images/files-rename.png)
+![The rename field on a row in the Files tree, with the name before .md selected](images/files-rename.png)
 
 ## Move a file or folder to the Trash
 
@@ -231,12 +231,12 @@ Right-click a file or folder for these items:
 
 **Open** and **Open to the Side** are greyed out for a folder.
 
-![The right-click menu of a file in the Files tree](images/files-row-menu.png)
+![The right-click menu of a file in the Files tree, from Open to Copy Path](images/files-row-menu.png)
 
 Right-click the Files header, or the space below the list, for **New File**,
 **New Folder** and **Collapse All**. **Collapse All** closes every folder in the tree.
 
-![The right-click menu of the Files header](images/files-header-menu.png)
+![The right-click menu of the empty space below the Files list: New File, New Folder and Collapse All](images/files-header-menu.png)
 
 To open a row's menu from the keyboard, press Shift+F10, or the Menu key on Windows and
 Linux. The menu opens at the mouse pointer, not next to the row.
