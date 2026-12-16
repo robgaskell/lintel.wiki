@@ -44,6 +44,11 @@ stays, so you can still update at any time.
 If you open a file from your file manager while the update installs, it opens once Lintel
 has restarted.
 
+If a Lintel window stops responding, Lintel asks: "A Lintel window is not responding.
+Install the update anyway? Unsaved changes in it may be lost." Choose **Install Anyway** to
+go on. On Windows and Linux, Escape or closing the prompt cancels. On Windows, Enter
+presses **Install Anyway**, and on Linux it may do the same.
+
 Do not quit Lintel, log out or shut down while an update installs. On macOS this can stop
 the install part way. If Lintel then does not open, download it again (see
 [Update by hand](#update-by-hand)).

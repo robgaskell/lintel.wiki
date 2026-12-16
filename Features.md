@@ -40,6 +40,8 @@ the toolbar.
 
 This lets you read one part of a long document while you edit another.
 
+![One document shown in two groups in Edit, each at a different section](images/split-two-views-edit.png)
+
 ## Tabs, groups and windows
 
 Each file opens in its own tab. Tabs sit in groups, and a window can hold several groups.
@@ -55,22 +57,28 @@ To arrange tabs, drag them:
 
 A group never shows two views of the same document.
 
-Right-click a tab for these items: **Close**, **Close Others**, **Close All**,
-**Copy Contents**, **Copy Path**, **Split Right**, **Split Down**, **Open in New Window**,
-**Pin Tab**, and an item that shows the file in your file manager. That last item is
-**Reveal in Finder** on macOS, **Show in Explorer** on Windows, and **Show in Folder** on
-Linux.
+Right-click a tab for these items: **Close**, **Close Others**,
+**Close Tabs to the Left**, **Close Tabs to the Right**, **Close All**, **Copy Contents**,
+**Copy Path**, **Split Right**, **Split Down**, **Open in New Window**, **Pin Tab**, and an
+item that shows the file in your file manager. That last item is **Reveal in Finder** on
+macOS, **Show in Explorer** on Windows, and **Show in Folder** on Linux.
+
+The **Window** menu has some of these items too, for the active tab, so you can reach them
+from the keyboard. An item that does not apply is greyed out.
 
 - **Copy Contents** copies the text as it is now, including unsaved edits.
 - **Pin Tab** keeps a tab at the left of its group and hides its close mark.
   **Close Others** and **Close All** leave pinned tabs open. Choose **Unpin Tab** to undo it.
 - When a tab moves to another window, its undo history and scroll position stay behind.
 
+The window's title names the active tab, such as "notes.md — Lintel".
+
 ### Session restore
 
 When you quit and reopen Lintel, it reopens your windows, groups, tabs and views as you
-left them. Each view comes back at its own scroll position, with its mode and pin. The
-outline column keeps its width and whether it was collapsed.
+left them. Each view comes back at its own scroll position, with its mode and pin. Each
+window's sidebar comes back with its open folder, its view (Files or Outline), its width,
+and whether it was folded or hidden.
 
 Lintel reopens files that are saved on disk. Untitled documents are not reopened. If a file has gone, the status bar says so, for
 example "1 file from last session was not found".
@@ -80,32 +88,40 @@ example "1 file from last session was not found".
 - **File > Open…** and **File > Open Recent**.
 - Drop files from Finder, Explorer or your file manager onto a window.
 - In an empty window, click **Open a file**, **create one**, or a file in the **Recent** list.
+- Click a file in the sidebar's **Files** view. See [Sidebar and folders](Sidebar-and-Folders).
 - Use the `lintel` command (see below).
 
 Lintel opens UTF-8 text files only. If you open another kind of file, Lintel says
 "Lintel opens UTF-8 text files only."
 
-## Outline
+## Sidebar
 
-The outline lists the headings of the active tab in a column at the left of the window.
-Click a heading to go to it. The heading you are reading is marked as you scroll.
+![The sidebar in Outline view, with the document's headings and the current one marked](images/sidebar-outline.png)
 
-- To make the column a narrow rail, click **Collapse Outline** at its top. Click
-  **Expand Outline** to open it again.
-- To resize it, drag its right edge. Double-click the edge to go back to the standard width.
-- To hide it completely, untick **View > Show Outline**, or click **Outline** on the toolbar.
+The sidebar runs down the left side of each window. It has two views:
 
-Lintel remembers the outline's width and state for each window.
+- **Files** shows a folder you open, as a tree of its Markdown files. You can open, make,
+  rename and move files and folders to the Trash from there.
+- **Outline** lists the headings of the active tab. Click a heading to go to it. The
+  heading you are reading is marked as you scroll.
+
+To open a folder, choose **File > Open Folder…**. **View > Files** (Shift+Cmd+E) and
+**View > Outline** (Shift+Cmd+O) show the sidebar in that view. To fold the sidebar to a
+narrow strip, click **«** at its top. To hide it, untick **View > Show Sidebar**, or click
+**Sidebar** on the toolbar.
+
+For all of it, see [Sidebar and folders](Sidebar-and-Folders).
 
 ## Toolbar
 
 A toolbar runs across the top of each document window. It has **New**, **Open**, **Save**,
-**Undo**, **Redo**, **Split Right**, **Split Down** and **Outline**. Hover over a button to
+**Undo**, **Redo**, **Split Right**, **Split Down** and **Sidebar**. Hover over a button to
 see its name, and its shortcut if it has one.
 
 In Edit and Split, each pane also has formatting buttons: **Bold**, **Italic**,
 **Heading**, **Link**, **Bulleted list**, **Task list**, **Insert table** and
 **Code block**. **Heading** steps the line through `#`, `##`, `###` and back to plain text.
+These buttons show their shortcut when you hover over them too, such as "Bold (⌘B)".
 
 To hide the toolbar and the formatting buttons in every window, untick
 **View > Show Toolbar**. The **Edit**, **Split** and **Read** switch stays.
@@ -122,7 +138,9 @@ shows a count, such as "3 lint warnings", in the status bar.
   **Fix all**.
 - Click **Fix all** in the status bar to fix every issue that has a fix.
 - Put the cursor on an issue and press Option+Enter on macOS, or Alt+Enter on Windows and
-  Linux, to see its fixes.
+  Linux, to see its fixes. This is **Edit > Lint > Show Fixes at Cursor**.
+- Choose **Edit > Lint > Next Lint Problem** to go to the next issue and open its card.
+  Press Cmd+' on macOS, or F8 on Windows and Linux.
 
 You can turn rules on and off in Settings, or with a `.markdownlint` file. For the rules,
 the settings and the config files Lintel reads, see [Lint rules](Lint-Rules).
@@ -184,7 +202,9 @@ Read and Split show the rendered page.
 
 - **Mermaid diagrams.** A fenced code block marked `mermaid` shows as a diagram. If the
   diagram has an error, Lintel shows the error instead. Diagrams follow the light or dark
-  theme.
+  theme. A diagram wider than the page shows at full size, and you can scroll it sideways.
+  To give a diagram a name for screen readers, add an `accTitle:` line. See
+  [Accessibility](Accessibility#diagrams-formulas-and-images).
 - **Maths.** Write a formula between dollar signs, such as `$E = mc^2$`. Two dollar signs
   on lines of their own, or a fenced code block marked `math`, make a formula on its own
   line. The rules follow GitHub's: `costs $5 and $10` stays text, and `\$` is a dollar
@@ -198,7 +218,8 @@ Read and Split show the rendered page.
   **Front matter** card above the page. A list of plain values shows as small labels. If
   the YAML has an error, the card shows the error and its line. The card leaves out `lang`,
   the document's spelling language.
-- **Tables, strikethrough and web addresses.** A bare web address becomes a link.
+- **Tables, strikethrough and web addresses.** A bare web address becomes a link. A table
+  wider than the page scrolls sideways in a box of its own.
 - **Task lists.** `- [ ]` and `- [x]` show as boxes.
 - **Collapsible sections.** HTML `<details>` and `<summary>` show as a section you can open
   and close.
@@ -207,13 +228,15 @@ Read and Split show the rendered page.
 
 ### Links in the page
 
+Links are underlined.
+
 - A web or email link opens in your browser or email app.
 - A link to a heading, such as `[Setup](#setup)`, scrolls to that heading.
 - A link to another `.md` or `.markdown` file opens that file in a Lintel tab.
 
 ### Ticking tasks in Read view
 
-![Read view with a ticked task and the find bar showing 1 of 4 matches](images/read-find-tasks.png)
+![Read view with a ticked task, and the find bar showing the current match and how many matches there are](images/read-find-tasks.png)
 
 In Read, or in Split's page, click a task box to tick or untick it. You can also focus the
 box and press Space. The document changes to `- [x]` or `- [ ]`.
@@ -230,6 +253,9 @@ Choose **Edit > Find…**, or press Cmd+F.
   highlights each one, with the current match stronger. Press Enter for the next match and
   Shift+Enter for the previous one. Press Escape to close it.
 
+The current match has a brighter colour and a second sign: an outline in the editor, and an
+outline or an underline in Read.
+
 Find in Read ignores letter case. It matches across bold and italic text. It skips the
 hidden part of a closed `<details>` section and searches only its summary. It does not
 find text inside a formula, and a match never runs across one.
@@ -243,6 +269,9 @@ To add an image, drop the image file onto the editor. Lintel inserts a link to i
 line, such as `![photo](images/photo.png)`. If you drop it on the rendered page instead, the
 link goes at the editor's cursor. The path is relative to the document's folder. For an
 untitled document, the path is the full path, so save the document first.
+
+If Lintel cannot show an image, it shows the image's alt text with the reason under it,
+such as "Save the document to show relative images."
 
 ### Web images
 
@@ -282,19 +311,47 @@ Open Settings and go to **Appearance**.
 - **Theme**: **Light**, **Dark** or **Match system**. Lintel starts with Match system.
 - **Accent colour**: **Blue**, **Teal**, **Violet**, **Orange** or **Pink**.
 - **Custom…** opens a **Light palette** and a **Dark palette**. In each you can set
-  **Background**, **Text**, **Accent**, **Link** and **Code background**. Lintel warns
-  "Low contrast: hard to read" when a colour is hard to read. **Restore default colours**
-  puts the palette back.
+  **Background**, **Text**, **Accent**, **Link** and **Code background**. If some colours
+  are hard to tell apart, Lintel says which in plain words, such as "The accent colour is
+  too faint on the page." You can still save any colours. **Restore default colours** puts
+  the palette back.
 - **Reading font**: **System**, **Georgia**, **Charter** or **Iowan Old Style**.
 - **Editor font**: **System mono**, **Menlo**, **JetBrains Mono** or **Cascadia Code**.
 - **Text size**: 12 to 24 px. Lintel starts at 16 px.
 
 A **Preview** shows the result as you choose.
 
+![Settings, Appearance section, in the dark theme](images/settings-appearance.png)
+
+## Interface language
+
+![Lintel with its menus and labels in German, and the Files view open](images/interface-de.png)
+
+Lintel's menus, labels, dialogs and messages are in English and German.
+
+To choose the language:
+
+1. Open Settings and go to **Appearance**.
+2. Under **Language**, choose **Match system**, **English** or **Deutsch**.
+
+Lintel changes language at once, in every window, with no restart. **Match system**
+follows your computer's language. If Lintel does not have that language, it uses English.
+
+![Settings, Appearance section, with the Language list](images/settings-language.png)
+
+Some text stays in English whichever language you choose. This includes markdownlint's
+detail in square brackets on a lint warning, error messages from the maths and diagram
+libraries, and some items macOS adds to the menus. Spelling is still checked in English
+only. For the full list, see
+[What stays in English](https://github.com/robgaskell/lintel/blob/main/docs/known-issues.md#what-stays-in-english).
+
 ## The `lintel` command
 
 `lintel notes.md` opens `notes.md` from a terminal. If Lintel is already running, the file
 opens in a new tab.
+
+`lintel ~/notes` opens the folder `notes` in the sidebar's Files view. You can give a
+folder and files together. See [Sidebar and folders](Sidebar-and-Folders#open-a-folder).
 
 To add the command, open Settings, go to **Files**, and choose
 **Install command-line tool**. If the folder it uses is not on your PATH, Lintel tells you
@@ -310,11 +367,13 @@ Or press Cmd+, on macOS and Ctrl+, on Windows and Linux.
 
 Settings has six sections.
 
-- **Appearance**: theme, accent colour, custom palettes, fonts, text size and
-  **Remote images**. See [Themes and colours](#themes-and-colours).
+- **Appearance**: theme, accent colour, custom palettes, fonts, **Language**, text size
+  and **Remote images**. See [Themes and colours](#themes-and-colours) and
+  [Interface language](#interface-language).
 - **Editor**: **Default mode for new tabs**, which is Edit, Split or Read.
 - **Files**:
-  - **Recent files to show**, from 0 to 20. 0 hides **File > Open Recent**.
+  - **Recent files to show**, from 0 to 20. It sets how many recent files Lintel lists,
+    and how many recent folders, up to 5. 0 hides **File > Open Recent**.
   - **Install command-line tool** adds the `lintel` command.
   - **Make Lintel the default** opens `.md` and `.markdown` files in Lintel. On Windows
     this opens the Default apps page of Windows Settings, where you choose Lintel.

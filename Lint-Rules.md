@@ -131,7 +131,8 @@ of the rules in Settings. The two are not combined. In that case:
 - the **Lint documents with markdownlint** switch in Settings still turns all linting off
 
 If Lintel cannot read the file, it uses the rules in Settings instead. The status bar shows
-"Lint config error" and the file's name. Hover over it to see why.
+"Lint config error" and the file's name. Click it, or press Enter on it, to see why in a
+panel above the status bar. Press Escape to close the panel.
 
 ### When changes take effect
 
@@ -178,6 +179,22 @@ Windows and Linux). The lint card shows each issue there, with:
 - **Fix**, if Lintel can fix the issue
 - **Turn off this rule**, if the rule comes from Settings
 
+### Go to the next problem
+
+Choose **Edit > Lint > Next Lint Problem**, or press Cmd+' on macOS or F8 on Windows and
+Linux. The cursor moves to the next problem and its lint card opens. After the last
+problem, it goes back to the first.
+
+If there is nowhere to go, the status bar says why:
+
+- "No more lint problems": the document has none.
+- "Lint is off": lint is turned off in Settings.
+- "This document was not linted": the document is too large, or lint failed.
+- "Lint has not finished": try again in a moment.
+
+**Edit > Lint > Show Fixes at Cursor** opens the lint card for the problem at the cursor,
+as Option+Enter (Alt+Enter on Windows and Linux) does.
+
 ### The lint list
 
 ![The lint list above the status bar, with Fix all and a Fix button for each issue](images/lint-list.png)
@@ -188,7 +205,8 @@ the message.
 
 - Click a row, or press Enter on it, to move the cursor to that issue. The list stays open.
 - Choose **Fix** on a row to fix that issue.
-- Press Escape, or choose the × button, to close the list.
+- Press Escape, or choose the × button, to close the list. Focus goes back to the lint
+  count in the status bar.
 
 ### Fix and Fix all
 

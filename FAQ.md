@@ -40,8 +40,8 @@ In a file called `settings.json`, in this folder:
 - **Windows**: `%APPDATA%\com.robgaskell.lintel`
 - **Linux**: `~/.local/share/com.robgaskell.lintel`
 
-The same folder holds `session.json` (the windows and tabs to reopen) and `recent.json`
-(your recent files).
+The same folder holds `session.json` (the windows, tabs and folders to reopen) and
+`recent.json` (your recent files and folders).
 
 Use the Settings window rather than editing `settings.json` by hand. If one value in the
 file is wrong, Lintel resets the whole group that value belongs to. See the
@@ -74,6 +74,39 @@ English (UK) and English (US). Choose the default in Settings > **Spelling**, or
 language for one document from the status bar. See [Spelling](Features#spelling).
 
 To turn spelling off, open Settings, go to **Spelling**, and turn off **Check spelling**.
+
+Lintel's menus and labels are in German too, but there is no German spelling dictionary
+yet.
+
+## Which languages is Lintel in?
+
+English and German. Open Settings, go to **Appearance**, and choose a **Language**:
+**Match system**, **English** or **Deutsch**. Lintel changes language at once, with no
+restart. **Match system** follows your computer's language, and uses English if Lintel does
+not have it. Some text stays in English; see
+[Interface language](Features#interface-language).
+
+## Can Lintel open a folder?
+
+Yes. Choose **File > Open Folder…**, or run `lintel ~/notes` from a terminal, or drop a
+folder on a Lintel window. The folder shows in the sidebar's **Files** view, as a tree of
+its Markdown files. From there you can open files, make new files and folders, rename them
+and move them to the Trash. See [Sidebar and folders](Sidebar-and-Folders).
+
+Each window can have one folder open. Lintel reopens it when you restart.
+
+## Can Lintel delete files?
+
+No. **Move to Trash** in the sidebar's Files view moves a file or folder to the Trash, or
+the Recycle Bin on Windows, after it asks you. If the move fails, the item stays where it
+was. To get an item back, restore it from the Trash or Recycle Bin. See
+[Sidebar and folders](Sidebar-and-Folders#move-a-file-or-folder-to-the-trash).
+
+## Can I use Lintel with the keyboard or a screen reader?
+
+Yes. F6 moves focus between the toolbar, the sidebar, the document and the status bar.
+Editors, pages, tabs, the outline and the Files tree have names that screen readers read.
+See [Accessibility](Accessibility) for what works and what is not done yet.
 
 ## Where are the words I added to the dictionary?
 
@@ -117,6 +150,8 @@ Yes, if they are UTF-8 text files. Drop the file on a Lintel window.
 On macOS, the **File > Open…** dialog lists only `.md` and `.markdown` files. On Linux, its
 "All files" filter lists only names with a dot in them. In both cases, drop the file on the
 window instead.
+
+The sidebar's **Files** view lists only `.md` and `.markdown` files.
 
 ## Why do my images not show?
 

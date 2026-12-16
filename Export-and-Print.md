@@ -11,19 +11,22 @@ All four commands are in the **File** menu and work on the document in the activ
 
 Lintel always prints the document as Read mode shows it, whatever mode the tab is in. In
 Edit, Read or Split, you get the formatted document, not the Markdown source. The window's
-toolbar, tabs, outline and status bar do not print.
+toolbar, sidebar, tabs and status bar do not print.
 
 - **Colours.** Lintel prints in its light colours, even when the app uses the dark theme.
   It uses your reading font, text size and light colours from **Settings > Appearance**.
 - **Diagrams.** Mermaid diagrams print drawn, in the light theme. Lintel waits for them to
-  finish drawing before the print dialog opens.
+  finish drawing before the print dialog opens. A wide diagram is made smaller to fit the
+  page.
 - **Maths** prints as drawn in the page. A formula on its own line is not split across
   two pages.
 - **Images.** Images from your computer print. Lintel waits for them to load first.
   Images from the web print only if Lintel may load them: see **Remote images** in
-  **Settings > Appearance**. Otherwise a box with the image's alt text prints in their
-  place.
+  **Settings > Appearance**. Otherwise a box with the image's alt text and
+  "Image not available" prints in their place.
 - **Front matter** prints as the card Read mode shows.
+- **Tables** wider than the page print in full.
+- **Links** print underlined.
 - **Task lists** print with their boxes ticked or not, as in the document.
 - **Find highlights** do not print.
 
@@ -68,16 +71,20 @@ it to someone.
 - **Colours** are always the light ones. The file names your reading font; a computer
   without that font shows another one.
 - **Code blocks** keep their syntax colours.
-- **Diagrams** are drawn into the page as SVG, in the light theme.
+- **Diagrams** are drawn into the page as SVG, in the light theme. A wide diagram is made
+  smaller to fit the page. Screen readers read each diagram as one image, named by its
+  `accTitle:` line. See [Accessibility](Accessibility#diagrams-formulas-and-images).
 - **Maths** is drawn, with its fonts inside the file. This makes a file with maths about
   370 KB larger.
 - **Images from your computer** are copied into the file, so they still show when you move
-  or send it.
+  or send it. An image Lintel cannot find shows as a box with its alt text and
+  "Image not available".
 - **Images from the web** are not downloaded. Each becomes a link that shows the image's
   alt text, or its address if it has none.
 - **Front matter** shows as the card Read mode shows.
 - **Task lists** show their boxes, but you cannot tick them.
-- **Links to headings** in the same document work.
+- **Links** are underlined. Links to headings in the same document work.
+- **Tables** wider than the page scroll sideways in a box of their own.
 - **The page title** is the document's name without `.md`.
 
 The file loads nothing from the internet and has no scripts.
@@ -122,8 +129,8 @@ differently from the page; see the
 
 An untitled document has no folder, so Lintel cannot find images given by a relative path,
 such as `images/chart.png`. After the export, Lintel says: "Save the document first to
-embed its local images." In HTML, each such image shows as a box with its alt text. In
-Word, it shows as its alt text. Save the document, then export again.
+embed its local images." In HTML, each such image shows as a box with its alt text and
+"Image not available". In Word, it shows as its alt text. Save the document, then export again.
 
 ### A file that is open in Lintel
 

@@ -31,8 +31,9 @@ Lintel asks about unsaved changes before it quits.
 **Close Tab** closes the active tab. With no tab open, it closes the window. In the
 Settings window, it closes Settings.
 
-**Open Recent**, **Export as PDF…**, **Export as HTML…** and **Export as Word…** have no
-shortcut. See [Export and print](Export-and-Print).
+**Open Folder…**, **Open Recent**, **Close Folder**, **Export as PDF…**,
+**Export as HTML…** and **Export as Word…** have no shortcut. See
+[Sidebar and folders](Sidebar-and-Folders) and [Export and print](Export-and-Print).
 
 ## Edit menu
 
@@ -46,11 +47,13 @@ shortcut. See [Export and print](Export-and-Print).
 | **Select All** | Cmd+A | Ctrl+A |
 | **Find…** | Cmd+F | Ctrl+F |
 | **Find and Replace…** | Option+Cmd+F | Ctrl+Alt+F |
+| **Lint > Next Lint Problem** | Cmd+' | F8 |
+| **Lint > Show Fixes at Cursor** | Option+Enter | Alt+Enter |
 | **Spelling > Next Misspelling** | Cmd+; | F7 |
 
 Undo and Redo work in Read view too, for example after you tick a task box. In Read view,
-**Find…** opens the preview's find bar, and **Find and Replace…** and **Next Misspelling**
-do nothing.
+**Find…** opens the preview's find bar, and **Find and Replace…**, the **Lint** items and
+**Next Misspelling** do nothing.
 
 ## View menu
 
@@ -59,9 +62,12 @@ do nothing.
 | **Edit** (Edit view) | Cmd+1 | Ctrl+1 |
 | **Split** (Split view) | Cmd+2 | Ctrl+2 |
 | **Read** (Read view) | Cmd+3 | Ctrl+3 |
+| **Files** | Shift+Cmd+E | Ctrl+Shift+E |
+| **Outline** | Shift+Cmd+O | Ctrl+Shift+O |
 | **Split Right** | Cmd+\ | Ctrl+\ |
 
-**Show Outline**, **Show Toolbar** and **Split Down** have no shortcut.
+**Files** and **Outline** show the sidebar in that view and move focus into it.
+**Show Sidebar**, **Show Toolbar** and **Split Down** have no shortcut.
 
 ## Window menu
 
@@ -69,9 +75,20 @@ do nothing.
 | --- | --- | --- |
 | **Show Next Tab** | Shift+Cmd+] or Ctrl+Tab | Ctrl+Tab or Ctrl+Page Down |
 | **Show Previous Tab** | Shift+Cmd+[ or Ctrl+Shift+Tab | Ctrl+Shift+Tab or Ctrl+Page Up |
+| **Focus Next Area** | F6 | F6 |
+| **Focus Previous Area** | Shift+F6 | Shift+F6 |
 | **Minimize** | Cmd+M | – |
 
-On Linux the **Window** menu has only the two tab commands.
+**Focus Next Area** and **Focus Previous Area** move focus between the toolbar, the
+sidebar, the document and the status bar. On a Mac laptop whose top row of keys controls
+the brightness and sound, press Fn+F6. See [Accessibility](Accessibility).
+
+The **Window** menu also has items for the active tab, with no shortcut: **Pin Tab**
+(**Unpin Tab** on a pinned tab), **Close Other Tabs**, **Close Tabs to the Right**,
+**Close All Tabs**, **Open in New Window**, **Copy Path**, and **Reveal in Finder**
+(**Show in Explorer** on Windows, **Show in Folder** on Linux).
+
+On Linux the **Window** menu has no **Minimize** or **Maximize**.
 
 ## Help menu
 
@@ -108,13 +125,14 @@ Press Cmd+F or Ctrl+F to open the find panel.
 
 | Action | macOS | Windows and Linux |
 | --- | --- | --- |
+| Go to the next lint problem and open its card | Cmd+' | F8 |
 | Open the lint card for the issue at the cursor | Option+Enter | Alt+Enter |
-| In the lint card: run the focused button (**Fix** or **Turn off this rule**) | Enter | Enter |
+| In the lint card: run the focused button (**Fix** or **Turn off this rule**) | Enter or Space | Enter or Space |
 | In the lint card: move between its buttons | Tab, Shift+Tab | Tab, Shift+Tab |
 | In the lint card: close it and go back to the text | Escape | Escape |
 | In the lint list: move between issues | Up, Down | Up, Down |
 | In the lint list: go to the issue | Enter | Enter |
-| Close the lint list | Escape | Escape |
+| Close the lint list and go back to the lint count | Escape | Escape |
 
 The lint card opens with focus on its first **Fix** button. To open the lint list, click
 the lint count in the status bar. See [Lint rules](Lint-Rules).
@@ -126,7 +144,7 @@ the lint count in the status bar. See [Lint rules](Lint-Rules).
 | Go to the next misspelt word and open its card | Cmd+; | F7 |
 | Open the spelling card for the word at the cursor | Option+Enter | Alt+Enter |
 | Open the right-click menu for the word at the cursor | – | Menu key or Shift+F10 |
-| In the spelling card: use the focused suggestion or button | Enter | Enter |
+| In the spelling card: use the focused suggestion or button | Enter or Space | Enter or Space |
 | In the spelling card: move between its buttons | Tab, Shift+Tab | Tab, Shift+Tab |
 | In the spelling card: close it and go back to the text | Escape | Escape |
 | Language in the status bar: open its list | Enter or Space | Enter or Space |
@@ -147,14 +165,48 @@ See [Spelling](Features#spelling).
 | Close the find bar | Escape | Escape |
 | Tick or untick the focused task box | Space | Space |
 
-## Outline and tabs
+## Sidebar
 
 | Action | macOS | Windows and Linux |
 | --- | --- | --- |
+| Show Files and move focus there | Shift+Cmd+E | Ctrl+Shift+E |
+| Show Outline and move focus there | Shift+Cmd+O | Ctrl+Shift+O |
+| Sidebar tabs: switch between **Files** and **Outline** | Left, Right, Home, End | Left, Right, Home, End |
 | Outline: move between headings | Up, Down, Home, End | Up, Down, Home, End |
 | Outline: go to the heading | Enter | Enter |
+| Sidebar edge: widen or narrow by 16 px | Right, Left | Right, Left |
+
+### Files tree
+
+| Action | macOS | Windows and Linux |
+| --- | --- | --- |
+| Move between rows | Up, Down, Home, End | Up, Down, Home, End |
+| Open a folder, then move to its first item | Right | Right |
+| Close a folder, or go to the folder above | Left | Left |
+| Open a file, or open or close a folder | Enter | Enter |
+| Go to the next row whose name starts with the letters you type | Type the letters | Type the letters |
+| Rename the file or folder | F2 | F2 |
+| In the name field: make or rename the item | Enter | Enter |
+| In the name field: cancel | Escape | Escape |
+| Move the file or folder to the Trash (Recycle Bin on Windows) | Cmd+Backspace or Delete | Delete |
+| Open the row's right-click menu | Shift+F10 | Shift+F10 or the Menu key |
+
+On a Mac keyboard, Backspace is the key marked **delete** (⌫), and Delete is forward
+delete (⌦). See [Sidebar and folders](Sidebar-and-Folders).
+
+## Tabs
+
+| Action | macOS | Windows and Linux |
+| --- | --- | --- |
 | Close the focused tab (not a pinned tab) | Delete or Backspace | Delete or Backspace |
 | Stop dragging a tab | Escape | Escape |
+
+## Status bar notices
+
+| Action | macOS | Windows and Linux |
+| --- | --- | --- |
+| Open a notice's details | Enter | Enter |
+| Close the details | Escape | Escape |
 
 ## What Escape does
 
@@ -165,7 +217,9 @@ Escape closes one thing at a time, in this order:
 3. Otherwise the editor handles Escape as usual.
 
 Outside the editor, Escape closes the lint list. In the lint card and the Read find bar,
-Escape closes only that card or bar. On macOS, Escape never takes a window out of full
+Escape closes only that card or bar. In the Move to Trash prompt, Escape cancels.
+
+An Escape that closes nothing else also clears a status bar notice. On macOS, Escape never takes a window out of full
 screen.
 
 ## Standard editing keys

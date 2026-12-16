@@ -1,10 +1,12 @@
 **[Home](Home)**
 
 - [Features](Features)
+- [Sidebar and folders](Sidebar-and-Folders)
 - [Keyboard shortcuts](Keyboard-Shortcuts)
 - [Lint rules](Lint-Rules)
 - [Export and print](Export-and-Print)
 - [Updating](Updating)
+- [Accessibility](Accessibility)
 - [FAQ](FAQ)
 
 **Links**
