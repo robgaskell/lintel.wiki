@@ -1,116 +1,73 @@
-Lintel updates itself. It finds and downloads a new version in the background, then waits
-for you to choose when to restart.
+Lintel finds and downloads new versions by itself, then waits for you to restart.
 
 ## When Lintel checks
 
-Lintel checks GitHub for a new version:
+Lintel checks GitHub 10 seconds after it starts, then once a day while it stays open. Time
+asleep counts towards the day. The check sends nothing about you or your files.
 
-- 10 seconds after it starts;
-- then once a day while it stays open.
-
-The daily check goes by the clock, so time your computer spends asleep counts towards the
-day. If a check fails, for example because you are offline, Lintel tries again after 10
-minutes, up to 6 times. After that it waits a day.
-
-When Lintel finds a new version, it downloads it straight away. Once an update has
-downloaded, Lintel stops checking until you next start it.
-
-The check sends nothing about you or your files.
-
-## When an update is ready
-
-When the download finishes, Lintel tells you in two places:
-
-- a bar at the top of every window: "Lintel 0.2.3 is ready to install.", with the buttons
-  **Later** and **Restart now** (the version number is the new one);
-- a link in the status bar: **Update ready: restart**.
-
-**Later** hides the bar in every window until you next start Lintel. The status bar link
-stays, so you can still update at any time.
+- **If a check fails,** for example offline, Lintel tries again after 10 minutes, up to 6 times,
+  then waits a day.
+- **When it finds a new version,** it downloads it at once, then stops checking until you next
+  start Lintel.
 
 ## Install an update
 
-1. Choose **Restart now** in the update bar, or **Update ready: restart** in the status bar.
-2. If any document has unsaved changes, Lintel asks about each one, in every window:
-   - **Save** saves it and goes on;
-   - **Don't Save** goes on without saving it;
-   - **Cancel** stops the update. Lintel keeps running and the update stays ready.
-3. On Linux, enter your password when your system asks for it. See
-   [Linux: your password](#linux-your-password).
-4. Wait while Lintel installs the update. Each window shows **Installing update…** and you
-   cannot edit until it finishes.
-5. Lintel opens again in the new version, with the same windows and tabs.
+When an update is ready, a bar at the top of every window says, for example, "Lintel 0.2.3 is
+ready to install." **Later** hides the bar until you next start Lintel. The status bar shows
+**Update ready: restart** until you update.
 
-If you open a file from your file manager while the update installs, it opens once Lintel
-has restarted.
+1. Choose **Restart now** in the bar, or **Update ready: restart**.
+2. For each document with unsaved changes, in every window, choose **Save** or **Don't Save**.
+   **Cancel** stops: Lintel keeps running and the update stays ready.
+3. On Linux, enter your password when asked. Installing the new `.deb` or `.rpm` package needs
+   administrator rights.
+4. Wait while each window shows **Installing update…**. You cannot edit.
+5. Lintel opens in the new version, with the same windows and tabs.
 
-If a Lintel window stops responding, Lintel asks: "A Lintel window is not responding.
-Install the update anyway? Unsaved changes in it may be lost." Choose **Install Anyway** to
-go on. On Windows and Linux, Escape or closing the prompt cancels. On Windows, Enter
-presses **Install Anyway**, and on Linux it may do the same.
+A file you open from your file manager during the install opens once Lintel restarts.
 
-Do not quit Lintel, log out or shut down while an update installs. On macOS this can stop
-the install part way. If Lintel then does not open, download it again (see
-[Update by hand](#update-by-hand)).
+If a window stops responding, Lintel asks whether to install anyway, which may lose that
+window's unsaved changes. **Install Anyway** goes on. Escape cancels on Windows and Linux, and
+Enter installs on Windows.
 
-### Linux: your password
-
-On Linux, an update installs a new `.deb` or `.rpm` package. This needs administrator
-rights, so your system asks for your password before the update installs.
+> **Warning:** do not quit Lintel, log out or shut down during the install. On macOS this can stop
+> it part way. If Lintel then does not open, [update by hand](#update-by-hand).
 
 ## Settings > Updates
 
 ![Settings, Updates section](images/settings-updates.png)
 
-To open Settings, choose **Lintel > Settings…** on macOS or **File > Settings…** on Windows
-and Linux. Then choose **Updates**.
-
-- **Version** shows the version of Lintel you are running.
-- **Check for updates automatically** turns the 10-second and daily checks on or off. It is
-  on unless you turn it off.
-- **Check now** checks at once, even when automatic checks are off. The line below it shows
-  the result, such as "Lintel is up to date." with the time of the last check, or
-  "Downloading Lintel 0.2.3…".
-- **Restart now** appears when an update is ready. It does the same as **Restart now** in
-  the update bar.
-
-If no document window is open, **Restart now** in Settings says: "Open a document window,
-then try again."
+- **Version:** the version you are running.
+- **Check for updates automatically:** turns the 10-second and daily checks on or off. On by
+  default.
+- **Check now:** checks at once, even with automatic checks off. The result shows below, such
+  as "Lintel is up to date." and the time.
+- **Restart now:** appears when an update is ready, and works like the bar's button. It needs a
+  document window open.
 
 ## Updates are signed
 
-Every update is signed with Lintel's own update key. Lintel installs an update only if its
-signature checks out. If the signature is not valid, the update does not install, and
-**Settings > Updates** shows an error that says the update's signature is not valid.
-
-This is separate from Apple and Microsoft signing. See the
+Lintel installs only updates signed with its own update key. Otherwise, **Settings > Updates**
+says the signature is not valid. This key is separate from Apple and Microsoft signing: see the
 [code signing policy](https://github.com/robgaskell/lintel/blob/main/CODE_SIGNING_POLICY.md).
 
 ## If an update fails
 
-Lintel shows what went wrong under **Check now** in **Settings > Updates**. The message
-starts with one of these:
+- **"Could not check for updates"** or **"Could not download the update"**, under **Check
+  now**: check your connection, then choose **Check now** again.
+- **"Could not install the update"**, in a message window: the update stays ready, so choose
+  **Update ready: restart** again.
 
-- "Could not check for updates": the check did not work, for example because you are
-  offline. Check your connection, then choose **Check now**.
-- "Could not download the update": the download stopped. Choose **Check now** to try again.
-- "Could not install the update": Lintel shows this in a message window, not in Settings.
-  The update stays ready, so you can choose **Update ready: restart** again.
-
-If an update still fails, download Lintel again and install it by hand.
+If it still fails, update by hand.
 
 ## Update by hand
 
-1. Go to the [Releases page](https://github.com/robgaskell/lintel/releases).
-2. Download the installer for your system from the newest release.
-3. Quit Lintel.
-4. Install the new version the same way you first installed Lintel. The steps for each
-   system are in the [README](https://github.com/robgaskell/lintel#install).
+1. Download the installer for your system from the newest release on the
+   [Releases page](https://github.com/robgaskell/lintel/releases).
+2. Quit Lintel.
+3. Install it as you first did: see the
+   [install steps in the README](https://github.com/robgaskell/lintel#install).
 
-To see what changed in each version, read the
-[changelog](https://github.com/robgaskell/lintel/blob/main/CHANGELOG.md).
-
-## Known issues
-
-Some update problems are known, such as file types on Windows after an uninstall. See the
-[known issues](https://github.com/robgaskell/lintel/blob/main/docs/known-issues.md).
+The [changelog](https://github.com/robgaskell/lintel/blob/main/CHANGELOG.md) lists what
+changed. The [known issues](https://github.com/robgaskell/lintel/blob/main/docs/known-issues.md)
+list update problems, such as file types on Windows after an uninstall.

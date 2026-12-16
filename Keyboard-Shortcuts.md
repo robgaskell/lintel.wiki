@@ -1,12 +1,10 @@
-This page lists every keyboard shortcut in Lintel. Each table shows the macOS key and the
-Windows and Linux key side by side. For what each command does, see [Features](Features).
-
-On macOS, Cmd is the Command key (⌘) and Option is the Option key (⌥). Lintel's menus and
-toolbar tooltips show the same keys.
+Every keyboard shortcut in Lintel, for macOS and for Windows and Linux. Cmd is the Command key
+(⌘) and Option is the Option key (⌥). For what each command does, see [Features](Features).
 
 ## Lintel menu (macOS only)
 
 On Windows and Linux, **Settings…** and **Exit** are at the end of the **File** menu.
+Lintel asks about unsaved changes before it quits.
 
 | Command | macOS | Windows and Linux |
 | --- | --- | --- |
@@ -14,8 +12,6 @@ On Windows and Linux, **Settings…** and **Exit** are at the end of the **File*
 | **Hide Lintel** | Cmd+H | – |
 | **Hide Others** | Option+Cmd+H | – |
 | **Quit Lintel** (**Exit** on Windows and Linux) | Cmd+Q | Ctrl+Q |
-
-Lintel asks about unsaved changes before it quits.
 
 ## File menu
 
@@ -28,12 +24,8 @@ Lintel asks about unsaved changes before it quits.
 | **Close Tab** | Cmd+W | Ctrl+W |
 | **Print…** | Cmd+P | Ctrl+P |
 
-**Close Tab** closes the active tab. With no tab open, it closes the window. In the
-Settings window, it closes Settings.
-
-**Open Folder…**, **Open Recent**, **Close Folder**, **Export as PDF…**,
-**Export as HTML…** and **Export as Word…** have no shortcut. See
-[Sidebar and folders](Sidebar-and-Folders) and [Export and print](Export-and-Print).
+**Close Tab** closes the window when no tab is open, and closes Settings in the Settings
+window. The other **File** items have no shortcut.
 
 ## Edit menu
 
@@ -51,9 +43,9 @@ Settings window, it closes Settings.
 | **Lint > Show Fixes at Cursor** | Option+Enter | Alt+Enter |
 | **Spelling > Next Misspelling** | Cmd+; | F7 |
 
-Undo and Redo work in Read view too, for example after you tick a task box. In Read view,
-**Find…** opens the preview's find bar, and **Find and Replace…**, the **Lint** items and
-**Next Misspelling** do nothing.
+In Read view, Undo and Redo still work (for example, after you tick a task box) and **Find…**
+opens the preview's find bar. **Find and Replace…**, **Lint** and **Next Misspelling** do
+nothing there.
 
 ## View menu
 
@@ -66,8 +58,8 @@ Undo and Redo work in Read view too, for example after you tick a task box. In R
 | **Outline** | Shift+Cmd+O | Ctrl+Shift+O |
 | **Split Right** | Cmd+\ | Ctrl+\ |
 
-**Files** and **Outline** show the sidebar in that view and move focus into it.
-**Show Sidebar**, **Show Toolbar** and **Split Down** have no shortcut.
+**Files** and **Outline** show that sidebar view and move focus into it. The other **View**
+items have no shortcut.
 
 ## Window menu
 
@@ -79,25 +71,25 @@ Undo and Redo work in Read view too, for example after you tick a task box. In R
 | **Focus Previous Area** | Shift+F6 | Shift+F6 |
 | **Minimize** | Cmd+M | – |
 
-**Focus Next Area** and **Focus Previous Area** move focus between the toolbar, the
-sidebar, the document and the status bar. On a Mac laptop whose top row of keys controls
-the brightness and sound, press Fn+F6. See [Accessibility](Accessibility).
+F6 and Shift+F6 move focus between the toolbar, sidebar, document and status bar. On a Mac
+laptop whose top keys control brightness and sound, press Fn+F6. See
+[Accessibility](Accessibility).
 
-The **Window** menu also has items for the active tab, with no shortcut: **Pin Tab**
-(**Unpin Tab** on a pinned tab), **Close Other Tabs**, **Close Tabs to the Right**,
-**Close All Tabs**, **Open in New Window**, **Copy Path**, and **Reveal in Finder**
-(**Show in Explorer** on Windows, **Show in Folder** on Linux).
+The tab items in the **Window** menu, such as **Pin Tab** and **Copy Path**, and the **Help**
+menu have no shortcut. On Linux, the **Window** menu has no **Minimize** or **Maximize**.
 
-On Linux the **Window** menu has no **Minimize** or **Maximize**.
+## Tabs
 
-## Help menu
+These keys are the same on every system.
 
-The **Help** menu has no shortcuts.
+| Action | Key |
+| --- | --- |
+| Close the focused tab (a pinned tab stays open) | Delete or Backspace |
+| Stop dragging a tab | Escape |
 
 ## Formatting in the editor
 
-These work while the cursor is in the editor, in Edit or Split view. They match the
-buttons on the formatting bar.
+In Edit or Split view, with the cursor in the editor. They match the formatting bar.
 
 | Command | macOS | Windows and Linux |
 | --- | --- | --- |
@@ -112,128 +104,99 @@ buttons on the formatting bar.
 
 ## Find in the editor
 
-Press Cmd+F or Ctrl+F to open the find panel.
+In the find field, Enter goes to the next match and Shift+Enter to the previous one. In the
+replace field, Enter replaces the next match. Escape closes the find panel.
 
 | Action | macOS | Windows and Linux |
 | --- | --- | --- |
-| Next match | Cmd+G or F3, or Enter in the find field | Ctrl+G or F3, or Enter in the find field |
-| Previous match | Shift+Cmd+G or Shift+F3, or Shift+Enter in the find field | Ctrl+Shift+G or Shift+F3, or Shift+Enter in the find field |
-| Replace the next match | Enter in the replace field | Enter in the replace field |
-| Close the find panel | Escape | Escape |
+| Next match | Cmd+G or F3 | Ctrl+G or F3 |
+| Previous match | Shift+Cmd+G or Shift+F3 | Ctrl+Shift+G or Shift+F3 |
 
 ## Lint keys
 
-| Action | macOS | Windows and Linux |
-| --- | --- | --- |
-| Go to the next lint problem and open its card | Cmd+' | F8 |
-| Open the lint card for the issue at the cursor | Option+Enter | Alt+Enter |
-| In the lint card: run the focused button (**Fix** or **Turn off this rule**) | Enter or Space | Enter or Space |
-| In the lint card: move between its buttons | Tab, Shift+Tab | Tab, Shift+Tab |
-| In the lint card: close it and go back to the text | Escape | Escape |
-| In the lint list: move between issues | Up, Down | Up, Down |
-| In the lint list: go to the issue | Enter | Enter |
-| Close the lint list and go back to the lint count | Escape | Escape |
+These keys are the same on every system. For the next problem and the lint card, see the
+[Edit menu](#edit-menu).
 
-The lint card opens with focus on its first **Fix** button. To open the lint list, click
-the lint count in the status bar. See [Lint rules](Lint-Rules).
+| Action | Key |
+| --- | --- |
+| Lint card: run the focused button (**Fix** or **Turn off this rule**) | Enter or Space |
+| Lint card: move between its buttons | Tab, Shift+Tab |
+| Lint card: close it and go back to the text | Escape |
+| Lint list: move between issues | Up, Down |
+| Lint list: go to the issue | Enter |
+| Lint list: close it and go back to the lint count | Escape |
+
+The lint card opens with focus on its first **Fix**. To open the lint list, click the lint
+count in the status bar. See [Lint rules](Lint-Rules).
 
 ## Spelling keys
 
+For the next misspelling, see the [Edit menu](#edit-menu).
+
 | Action | macOS | Windows and Linux |
 | --- | --- | --- |
-| Go to the next misspelt word and open its card | Cmd+; | F7 |
 | Open the spelling card for the word at the cursor | Option+Enter | Alt+Enter |
 | Open the right-click menu for the word at the cursor | – | Menu key or Shift+F10 |
-| In the spelling card: use the focused suggestion or button | Enter or Space | Enter or Space |
-| In the spelling card: move between its buttons | Tab, Shift+Tab | Tab, Shift+Tab |
-| In the spelling card: close it and go back to the text | Escape | Escape |
-| Language in the status bar: open its list | Enter or Space | Enter or Space |
-| In the language list: move between languages | Up, Down | Up, Down |
-| In the language list: close it | Escape | Escape |
 
-Option+Enter or Alt+Enter opens the spelling card when the cursor is in a misspelt word,
-and the lint card otherwise. The spelling card opens with focus on its first suggestion.
-See [Spelling](Features#spelling).
+The rest are the same on every system:
+
+| Action | Key |
+| --- | --- |
+| Spelling card: use the focused suggestion or button | Enter or Space |
+| Spelling card: move between its buttons | Tab, Shift+Tab |
+| Spelling card: close it and go back to the text | Escape |
+| Language in the status bar: open its list | Enter or Space |
+| Language list: move between languages | Up, Down |
+| Language list: close it | Escape |
+
+The spelling card opens with focus on its first suggestion. If the word also has a lint issue,
+the card shows both. See [Spelling](Features#spelling).
 
 ## Read view
 
-| Action | macOS | Windows and Linux |
-| --- | --- | --- |
-| Open the find bar | Cmd+F | Ctrl+F |
-| Next match | Enter in the find field | Enter in the find field |
-| Previous match | Shift+Enter in the find field | Shift+Enter in the find field |
-| Close the find bar | Escape | Escape |
-| Tick or untick the focused task box | Space | Space |
+Cmd+F (Ctrl+F on Windows and Linux) opens the find bar. In the find field, Enter goes to the
+next match and Shift+Enter to the previous one. Escape closes the bar. Space ticks or unticks
+the focused task box.
 
 ## Sidebar
 
-| Action | macOS | Windows and Linux |
-| --- | --- | --- |
-| Show Files and move focus there | Shift+Cmd+E | Ctrl+Shift+E |
-| Show Outline and move focus there | Shift+Cmd+O | Ctrl+Shift+O |
-| Sidebar tabs: switch between **Files** and **Outline** | Left, Right, Home, End | Left, Right, Home, End |
-| Outline: move between headings | Up, Down, Home, End | Up, Down, Home, End |
-| Outline: go to the heading | Enter | Enter |
-| Sidebar edge: widen or narrow by 16 px | Right, Left | Right, Left |
+These keys are the same on every system. To show **Files** or **Outline**, see the
+[View menu](#view-menu).
+
+| Action | Key |
+| --- | --- |
+| Sidebar tabs: switch between **Files** and **Outline** | Left, Right, Home, End |
+| Outline: move between headings | Up, Down, Home, End |
+| Outline: go to the heading | Enter |
+| Sidebar edge: widen or narrow by 16 px | Right, Left |
 
 ### Files tree
 
-| Action | macOS | Windows and Linux |
-| --- | --- | --- |
-| Move between rows | Up, Down, Home, End | Up, Down, Home, End |
-| Open a folder, then move to its first item | Right | Right |
-| Close a folder, or go to the folder above | Left | Left |
-| Open a file, or open or close a folder | Enter | Enter |
-| Go to the next row whose name starts with the letters you type | Type the letters | Type the letters |
-| Rename the file or folder | F2 | F2 |
-| In the name field: make or rename the item | Enter | Enter |
-| In the name field: cancel | Escape | Escape |
-| Move the file or folder to the Trash (Recycle Bin on Windows) | Cmd+Backspace or Delete | Delete |
-| Open the row's right-click menu | Shift+F10 | Shift+F10 or the Menu key |
+| Action | Key |
+| --- | --- |
+| Move between rows | Up, Down, Home, End |
+| Open a folder, then move to its first item | Right |
+| Close a folder, or go to the folder above | Left |
+| Open a file, or open or close a folder | Enter |
+| Go to the next row whose name starts with the letters you type | Type the letters |
+| Rename the file or folder | F2 |
+| Name field: make or rename the item | Enter |
+| Name field: cancel | Escape |
+| Move to the Trash (Recycle Bin on Windows) | Cmd+Backspace or Delete on macOS, Delete on Windows and Linux |
+| Open the row's right-click menu | Shift+F10, or the Menu key on Windows and Linux |
 
-On a Mac keyboard, Backspace is the key marked **delete** (⌫), and Delete is forward
-delete (⌦). See [Sidebar and folders](Sidebar-and-Folders).
+On a Mac, Backspace is the key marked **delete** (⌫), and Delete is forward delete (⌦). See
+[Sidebar and folders](Sidebar-and-Folders).
 
-## Tabs
+## Escape
 
-| Action | macOS | Windows and Linux |
-| --- | --- | --- |
-| Close the focused tab (not a pinned tab) | Delete or Backspace | Delete or Backspace |
-| Stop dragging a tab | Escape | Escape |
+Escape closes one thing at a time. In the editor, an open find panel closes first, then an open
+lint list. On macOS, Escape never takes a window out of full screen.
 
-## Status bar notices
+## Windows and Linux
 
-| Action | macOS | Windows and Linux |
-| --- | --- | --- |
-| Open the details of a notice with more to say | Enter or Space | Enter or Space |
-| Close the details | Escape | Escape |
-
-## What Escape does
-
-Escape closes one thing at a time, in this order:
-
-1. In the editor, an open find panel closes first.
-2. Next, an open lint list closes. Your selection in the editor stays.
-3. Otherwise the editor handles Escape as usual.
-
-Outside the editor, Escape closes the lint list. In the lint card and the Read find bar,
-Escape closes only that card or bar. In the Move to Trash prompt, Escape cancels.
-
-An Escape that closes nothing else also clears a status bar notice. On macOS, Escape never takes a window out of full
-screen.
-
-## Standard editing keys
-
-The editor is CodeMirror 6. Its standard keys for moving the cursor, selecting, and
-deleting work as usual. See the
-[CodeMirror default keymap](https://codemirror.net/docs/ref/#commands.defaultKeymap).
-
-## Platform notes
-
-- Windows: Lintel turns off WebView2's own keys (such as F5, the zoom keys and F12), so
-  Ctrl+P and Ctrl+F reach only Lintel. This is not checked on a real machine yet. See
-  [known issues](https://github.com/robgaskell/lintel/blob/main/docs/known-issues.md).
-- Windows and Linux: a menu click within 1 second of the same shortcut can be dropped. See
-  [known issues](https://github.com/robgaskell/lintel/blob/main/docs/known-issues.md).
-- Windows and Linux: a key pressed with AltGr never runs a menu shortcut, so it types its
-  character as usual.
+- **AltGr:** a key pressed with AltGr never runs a menu shortcut, so it types its character.
+- **Menu clicks:** a menu click within 1 second of the same shortcut can be dropped. See the
+  [known issue](https://github.com/robgaskell/lintel/blob/main/docs/known-issues.md#windows-and-linux-a-menu-click-just-after-its-shortcut-can-be-dropped).
+- **Windows:** Lintel turns off WebView2's own keys, such as F5, F12 and the zoom keys, so Ctrl+P
+  and Ctrl+F reach only Lintel.
