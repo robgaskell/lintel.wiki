@@ -76,17 +76,17 @@ number in place of `013`.
 
 ## Turn rules on or off in Settings
 
-![Settings, Lint section, with each rule as a switch](images/settings-lint.png)
+![Settings, Lint section, with a checkbox for each rule](images/settings-lint.png)
 
 1. Open Settings: choose **Lintel > Settings…** on macOS, or **File > Settings…** on
    Windows and Linux. Or press Cmd+, (Ctrl+, on Windows and Linux).
 2. Choose **Lint**.
-3. To stop all linting, turn off **Lint documents with markdownlint**.
-4. To turn one rule on or off, use its switch under **Rules**. Each switch shows the rule's
-   ID and name, such as **MD013 line-length**, with its description below.
+3. To stop all linting, untick **Lint documents with markdownlint**.
+4. To turn one rule on or off, tick or untick its checkbox under **Rules**. Each checkbox
+   shows the rule's ID and name, such as **MD013 line-length**, with its description below.
 
 You can also turn a rule off from the lint card: choose **Turn off this rule**. This
-changes the same switch in Settings.
+changes the same checkbox in Settings.
 
 Settings can only turn rules on or off. To set a rule's options, such as the line length
 for MD013, use a `.markdownlint` file.
@@ -128,7 +128,7 @@ of the rules in Settings. The two are not combined. In that case:
 
 - the lint card says "Rule set by" and the file's name, and does not offer **Turn off this
   rule**
-- the **Lint documents with markdownlint** switch in Settings still turns all linting off
+- the **Lint documents with markdownlint** checkbox in Settings still turns all linting off
 
 If Lintel cannot read the file, it uses the rules in Settings instead. The status bar shows
 "Lint config error" and the file's name. Click it, or press Enter on it, to see why in a

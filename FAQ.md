@@ -62,8 +62,8 @@ does not change your default app.
 
 Open Settings and go to **Lint**.
 
-- To turn off all lint, turn off **Lint documents with markdownlint**.
-- To turn off one rule, turn off its switch in the list.
+- To turn off all lint, untick **Lint documents with markdownlint**.
+- To turn off one rule, untick its checkbox in the list.
 
 A document in a folder with a `.markdownlint` file uses that file's rules instead. See
 [Lint rules](Lint-Rules).

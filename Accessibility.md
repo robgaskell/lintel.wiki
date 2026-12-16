@@ -26,7 +26,7 @@ Mac laptop whose top row of keys controls the brightness and sound, press Fn+F6.
 
 In the sidebar, F6 stops on:
 
-- in Files, the row you last moved to, or the first row;
+- in Files, the row of the active tab's file if it shows, or else the first row;
 - in Files with no folder open, **Open Folder…**;
 - in Outline, the current heading, or the **Outline** tab if the document has no headings;
 - when the sidebar is folded, the strip's button for the current view.
@@ -42,7 +42,8 @@ has no button, it takes focus itself, and screen readers call it "Status bar".
   it goes to **Open a file**.
 - When you close a tab that is not active, with Delete or Backspace, focus goes to the tab
   that takes its place.
-- The **Window** menu has the items of a tab's right-click menu, for the active tab:
+- The **Window** menu has some of the items of a tab's right-click menu, for the active
+  tab:
   **Pin Tab**, **Close Other Tabs**, **Close Tabs to the Right**, **Close All Tabs**,
   **Open in New Window**, **Copy Path**, and **Reveal in Finder** (**Show in Explorer** on
   Windows, **Show in Folder** on Linux).
@@ -64,7 +65,8 @@ Some status bar notices have more to say, such as why a file did not open. Such 
 a button. Press it to see the details in a panel above the status bar. Press Escape to
 close the panel.
 
-A notice stays while it has focus. Otherwise it goes 10 seconds after your last key press,
+A notice stays while it has focus. Otherwise it goes 10 seconds after it appears or after
+your last key press,
 when you edit the document, when you press Escape, or when the next notice comes. Pressing
 Shift, Ctrl, Alt or Cmd, or moving the mouse, does not clear it.
 
@@ -124,7 +126,9 @@ Screen readers read these when they appear, without you moving to them:
 - the notice that a large file's preview is off, and the message when a page could not be
   shown;
 - "Installing update…";
-- status bar notices, such as "Renamed to chapter-1.md." or "No more lint problems";
+- status bar notices, such as "No more lint problems";
+- after a rename or a move to the Trash in Files, a sentence such as "Renamed to
+  chapter-1.md." This is read out only, not shown;
 - problems in Settings, such as a change that could not be saved.
 
 A tab in the background stays quiet until you show it.

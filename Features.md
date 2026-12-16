@@ -378,7 +378,7 @@ Settings has six sections.
   - **Make Lintel the default** opens `.md` and `.markdown` files in Lintel. On Windows
     this opens the Default apps page of Windows Settings, where you choose Lintel.
 - **Lint**: **Lint documents with markdownlint** turns lint on and off. Below it, each
-  rule has its own switch. See [Lint rules](Lint-Rules).
+  rule has its own checkbox. See [Lint rules](Lint-Rules).
 - **Spelling**: **Check spelling**, the default **Language**, and **Your words**. See
   [Spelling](#spelling-settings).
 - **Updates**: the version, **Check for updates automatically**, **Check now**, and

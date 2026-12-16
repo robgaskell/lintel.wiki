@@ -205,7 +205,7 @@ delete (⌦). See [Sidebar and folders](Sidebar-and-Folders).
 
 | Action | macOS | Windows and Linux |
 | --- | --- | --- |
-| Open a notice's details | Enter | Enter |
+| Open the details of a notice with more to say | Enter or Space | Enter or Space |
 | Close the details | Escape | Escape |
 
 ## What Escape does

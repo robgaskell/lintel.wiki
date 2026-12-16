@@ -60,7 +60,8 @@ You can open a folder in any of these ways:
 - Choose a folder from **File > Open Recent**. Folders come after the recent files, and
   each path ends in `/` (`\` on Windows).
 - Run the `lintel` command with a folder, such as `lintel ~/notes`. You can give files with
-  it: `lintel ~/notes plan.md` opens the folder and `plan.md`. If Lintel is already running,
+  it: `lintel ~/notes ~/notes/plan.md` opens the folder and `plan.md`. A file name with no
+  folder is taken from the terminal's current folder. If Lintel is already running,
   the folder opens in a Lintel window that is open.
 - Drop a folder from Finder, Explorer or your file manager onto a Lintel window.
 
@@ -72,7 +73,7 @@ first, and the status bar says how many it did not open, such as "Lintel opens o
 per window. 1 folder was not opened."
 
 When a folder opens from the command line or a drop, your keyboard focus stays where it
-was.
+was, unless it was in Files. Then it moves to the new folder's tree.
 
 ![Files with no folder open: the Open Folder… button and the Recent folders list](images/sidebar-no-folder.png)
 
@@ -104,8 +105,8 @@ shows as `~/…`. **File > Open Recent** lists the same folders.
   as numbers, so `chapter-2.md` comes before `chapter-10.md`.
 
 Files does not show names that start with a dot, such as `.git`, or `node_modules`. It
-does not show links to folders. If a folder holds more than 5,000 items, Files shows the
-first 5,000 and then "More items not shown." A folder with no Markdown files says "No
+does not show links to folders. If a folder holds more than 5,000 Markdown files and
+folders, Files shows 5,000 of them and then "More items not shown." A folder with no Markdown files says "No
 Markdown files in this folder."
 
 ### The active file
@@ -177,7 +178,8 @@ A new file's name must end in `.md` or `.markdown`.
 ## Rename a file or folder
 
 1. Select the row and press F2, or choose **Rename…** from its right-click menu. The name
-   becomes a field, with the part before the extension selected.
+   becomes a field. For a file, the part before the extension is selected; for a folder,
+   the whole name.
 2. Type the new name and press Enter. To cancel, press Escape.
 
 The same name rules apply as for a new file or folder. You can change only the letter case,
@@ -250,10 +252,11 @@ Some folders do not update by themselves:
   come back to its window.
 - **A folder too large to watch** updates each time you come back to its window. The status
   bar says "This folder is too large to watch. Lintel updates the list when you return to
-  the window." On Linux this can happen to a folder with many sub-folders, even hidden ones
-  such as `node_modules`.
+  the window." On Linux this can happen to a folder with many sub-folders, including
+  folders Files does not show, such as `.git` and `node_modules`.
 - **Some other network folders**, such as NFS, or SMB under `/Volumes` on macOS, may not
-  update at all. Close and open a folder in the tree to see its latest contents.
+  update at all. Close and open a folder in the tree to see its latest contents. For items
+  at the top of the open folder, choose **File > Close Folder** and open the folder again.
 
 If the open folder itself is deleted, Files says "This folder is no longer there." with
 **Open Folder…** and **Close Folder** buttons.
